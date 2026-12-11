@@ -1,0 +1,31 @@
+customer_id,customer_name,city,country,industry,payment_terms
+C001,Vistula Elektronik,Warsaw,Poland,Industrial,Net 45
+C002,Odra Controls,Wroclaw,Poland,Consumer IoT,Net 30
+C003,Mazovia Automation,Warsaw,Poland,Telecom,Net 30
+C004,Silesia Sensors,Wroclaw,Poland,Medical,Net 45
+C005,Baltica Devices,Warsaw,Poland,Medical,Net 60
+C006,Isar Embedded Systems,Munich,Germany,Energy,Net 30
+C007,Neckar Drive Tech,Stuttgart,Germany,Industrial,Net 60
+C008,Elbe Marine Electronics,Hamburg,Germany,Consumer IoT,Net 60
+C009,Bavaria MedTec,Munich,Germany,Automotive,Net 30
+C010,Swabia Motion,Stuttgart,Germany,Industrial,Net 45
+C011,Hanse Power Systems,Hamburg,Germany,Telecom,Net 30
+C012,Alpenwerk Elektronik,Vienna,Austria,Energy,Net 60
+C013,Danube Instruments,Vienna,Austria,Consumer IoT,Net 60
+C014,Styria Mobility,Graz,Austria,Consumer IoT,Net 45
+C015,Tyrol Metering,Graz,Austria,Consumer IoT,Net 30
+C016,Vltava Industrial,Prague,Czech Republic,Consumer IoT,Net 60
+C017,Moravia Circuits,Brno,Czech Republic,Telecom,Net 45
+C018,Bohemia LightWorks,Prague,Czech Republic,Industrial,Net 60
+C019,Petrin Robotics,Prague,Czech Republic,Energy,Net 60
+C020,Spilberk Telecom,Brno,Czech Republic,Medical,Net 60
+C021,Brabant Photonics,Eindhoven,Netherlands,Telecom,Net 60
+C022,Amstel IoT,Amsterdam,Netherlands,Medical,Net 30
+C023,Delta Lage Systems,Amsterdam,Netherlands,Automotive,Net 45
+C024,Kempen Semicon Tools,Eindhoven,Netherlands,Energy,Net 45
+C025,Zuider Energy Tech,Amsterdam,Netherlands,Consumer IoT,Net 45
+C026,Rhine Rail Signals,Stuttgart,Germany,Telecom,Net 30
+C027,Lech Battery Systems,Munich,Germany,Medical,Net 45
+C028,Oder Security Tech,Wroclaw,Poland,Consumer IoT,Net 30
+C029,Tatra HVAC Controls,Brno,Czech Republic,Telecom,Net 60
+C030,Maas Agri Electronics,Eindhoven,Netherlands,Medical,Net 60

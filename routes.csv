@@ -1,0 +1,23 @@
+route_id,origin,origin_hub,destination_city,destination_country,transport_mode,destination_hub,standard_transit_days
+R01,Hong Kong,HKG Airport,Warsaw,Poland,Air,Warsaw (air),6
+R02,Hong Kong,Hong Kong Port,Warsaw,Poland,Sea,Gdansk,35
+R03,Hong Kong,HKG Airport,Wroclaw,Poland,Air,Wroclaw (air),7
+R04,Hong Kong,Hong Kong Port,Wroclaw,Poland,Sea,Gdansk,36
+R05,Hong Kong,HKG Airport,Munich,Germany,Air,Munich (air),6
+R06,Hong Kong,Hong Kong Port,Munich,Germany,Sea,Hamburg,33
+R07,Hong Kong,HKG Airport,Stuttgart,Germany,Air,Stuttgart (air),6
+R08,Hong Kong,Hong Kong Port,Stuttgart,Germany,Sea,Hamburg,33
+R09,Hong Kong,HKG Airport,Hamburg,Germany,Air,Hamburg (air),6
+R10,Hong Kong,Hong Kong Port,Hamburg,Germany,Sea,Hamburg,31
+R11,Hong Kong,HKG Airport,Vienna,Austria,Air,Vienna (air),6
+R12,Hong Kong,Hong Kong Port,Vienna,Austria,Sea,Hamburg,35
+R13,Hong Kong,HKG Airport,Graz,Austria,Air,Graz (air),7
+R14,Hong Kong,Hong Kong Port,Graz,Austria,Sea,Hamburg,37
+R15,Hong Kong,HKG Airport,Prague,Czech Republic,Air,Prague (air),6
+R16,Hong Kong,Hong Kong Port,Prague,Czech Republic,Sea,Hamburg,34
+R17,Hong Kong,HKG Airport,Brno,Czech Republic,Air,Brno (air),7
+R18,Hong Kong,Hong Kong Port,Brno,Czech Republic,Sea,Hamburg,35
+R19,Hong Kong,HKG Airport,Eindhoven,Netherlands,Air,Eindhoven (air),6
+R20,Hong Kong,Hong Kong Port,Eindhoven,Netherlands,Sea,Rotterdam,31
+R21,Hong Kong,HKG Airport,Amsterdam,Netherlands,Air,Amsterdam (air),6
+R22,Hong Kong,Hong Kong Port,Amsterdam,Netherlands,Sea,Rotterdam,30

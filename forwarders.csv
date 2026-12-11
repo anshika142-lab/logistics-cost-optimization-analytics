@@ -1,0 +1,7 @@
+forwarder_id,forwarder_name,modes_offered,contract_start_year
+FF01,SkyBridge Cargo,Air,2019
+FF02,Pearl River Freight,Air;Sea,2018
+FF03,EuroAsia Express Lines,Air,2021
+FF04,Harbour Link Logistics,Sea,2017
+FF05,BlueOcean Consolidators,Sea,2022
+FF06,Orient Swift Forwarding,Air;Sea,2023
